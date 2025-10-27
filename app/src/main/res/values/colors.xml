@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pink">#E91E63</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#2196F3</color>
+    <color name="light_blue">#03A9F4</color>
+    <color name="dark_blue">#1565C0</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="light_gray">#E0E0E0</color>
+    <color name="dark_gray">#424242</color>
+    <color name="yellow">#FFEB3B</color>
+    <color name="amber">#FFC107</color>
+    <color name="gold">#FFD700</color>
+    <color name="green">#4CAF50</color>
+    <color name="dark_green">#2E7D32</color>
+    <color name="light_green">#81C784</color>
+    <color name="lime">#CDDC39</color>
+    <color name="olive">#808000</color>
+    <color name="forest_green">#228B22</color>
+    <color name="sea_green">#2E8B57</color>
+    <color name="spring_green">#00FF7F</color>
+    <color name="pastel_green">#B2E0B2</color>
+    <color name="mint_green">#98FF98</color>
+    <color name="tea_green">#D0F0C0</color>
+    <color name="honeydew">#F0FFF0</color>
+    <color name="teal">#009688</color>
+    <color name="aqua_green">#00FFFF</color>
+    <color name="turquoise">#40E0D0</color>
+    <color name="light_teal">#80CBC4</color>
+    <color name="off_white">#FAFAFA</color>
+    <color name="snow_white">#FFFAFA</color>
+    <color name="ghost_white">#F8F8FF</color>
+    <color name="ivory">#FFFFF0</color>
+    <color name="floral_white">#FFFAF0</color>
+</resources>
